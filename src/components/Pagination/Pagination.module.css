@@ -1,0 +1,41 @@
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 24px;
+    color: #e8edf7;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.pageButton {
+    display: grid;
+    width: 40px;
+    height: 40px;
+    place-items: center;
+    border: 1px solid #293951;
+    border-radius: 12px;
+    color: #b9d5ff;
+    background: #111d30;
+    font-size: 19px;
+    transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.pageButton:hover:not(:disabled) {
+    transform: translateY(-2px);
+    border-color: #4b83ce;
+    background: #1a2e4b;
+}
+
+.pageButton:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+    .page {
+        width: calc(100% - 28px);
+        margin: 32px auto 48px;
+    }
+}

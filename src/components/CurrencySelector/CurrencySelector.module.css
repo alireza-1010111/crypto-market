@@ -1,0 +1,40 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.currencyLabel {
+  color: #91a0b8;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.currencySelect {
+  min-width: 132px;
+  padding: 10px 38px 10px 13px;
+  border: 1px solid #27344a;
+  border-radius: 10px;
+  color: #e8edf7;
+  background: #111a2a;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.currencySelect option {
+  color: #e8edf7;
+  background: #111a2a;
+}
+
+@media (max-width: 640px) {
+  .toolbar {
+    justify-content: space-between;
+  }
+
+  .currencySelect {
+    min-width: 116px;
+  }
+}
