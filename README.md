@@ -127,10 +127,10 @@ Cryptocurrency market data is provided by the [CoinGecko API](https://www.coinge
 
 - [x] Initialize the React and Vite project
 - [x] Configure the development environment
-- [ ] Integrate the CoinGecko API
-- [ ] Build the cryptocurrency market overview
-- [ ] Implement search and pagination
-- [ ] Develop cryptocurrency detail pages
+- [x] Integrate the CoinGecko API
+- [x] Build the cryptocurrency market overview
+- [x] Implement search and pagination
+- [x] Develop cryptocurrency detail pages
 - [ ] Add interactive price charts
 - [ ] Improve responsive design and user experience
 
