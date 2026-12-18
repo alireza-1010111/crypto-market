@@ -1,0 +1,75 @@
+.chart { width: 100%; min-width: 0; }
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.rangeButtons { display: flex; flex-wrap: wrap; gap: 8px; }
+.rangeButton {
+  min-width: 48px;
+  padding: 9px 13px;
+  border: 1px solid #293b56;
+  border-radius: 9px;
+  color: #9fb0c8;
+  background: #111d30;
+  font-size: 12px;
+  font-weight: 700;
+  transition: color .16s ease, border-color .16s ease, background .16s ease;
+}
+.rangeButton:hover { color: #eaf3ff; border-color: #4a83c7; }
+.active {
+  color: #fff;
+  border-color: #397deb;
+  background: #2563c5;
+  box-shadow: 0 5px 16px rgba(37,99,197,.25);
+}
+.currencySelect {
+  min-width: 92px;
+  padding: 9px 12px;
+  border: 1px solid #293b56;
+  border-radius: 9px;
+  color: #e8edf7;
+  background: #111d30;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.currencySelect option { color: #e8edf7; background: #111d30; }
+.chartCanvas {
+  width: 100%;
+  min-width: 0;
+  height: 320px;
+}
+.chartStatus {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px;
+  color: #91a0b8;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center;
+}
+.chartStatus p { max-width: 520px; margin: 0; }
+.retryButton {
+  padding: 8px 14px;
+  border: 1px solid #397deb;
+  border-radius: 8px;
+  color: #fff;
+  background: #2563c5;
+  font-weight: 600;
+}
+.retryButton:hover { background: #3478dc; }
+@media (max-width: 520px) {
+  .toolbar { align-items: stretch; flex-direction: column; }
+  .rangeButtons { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+  .rangeButton { min-width: 0; padding: 9px 3px; }
+  .currencySelect { align-self: flex-end; }
+  .chartCanvas { height: 270px; }
+}
