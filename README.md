@@ -131,8 +131,8 @@ Cryptocurrency market data is provided by the [CoinGecko API](https://www.coinge
 - [x] Build the cryptocurrency market overview
 - [x] Implement search and pagination
 - [x] Develop cryptocurrency detail pages
-- [ ] Add interactive price charts
-- [ ] Improve responsive design and user experience
+- [x] Add interactive price charts
+- [x] Improve responsive design and user experience
 
 ---
 
